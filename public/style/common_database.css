@@ -45,8 +45,12 @@ a {
             width: 18%;
         }
 
+        tr:nth-child(even) {
+        	background-color: #f7f7f7;
+        }
+
         tr:hover {
-            background: rgba(0, 0, 0, 0.04);
+            background-color: #dadada;
         }
 
         .table-header th {
